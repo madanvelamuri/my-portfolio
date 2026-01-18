@@ -1,0 +1,47 @@
+---
+// src/layouts/Layout.astro
+import '../styles/global.css'; // [IMPORTANT] This links your global styles
+
+interface Props {
+	title: string;
+	description?: string;
+}
+
+const { title, description = "A modern portfolio for a creative developer." } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content={description} />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+		<title>{title}</title>
+	</head>
+	<body class="bg-background text-primary antialiased selection:bg-accent selection:text-white">
+		<slot />
+	</body>
+</html>
+
+<style is:global>
+  /* You can keep or remove the CSS here if it's already in global.css */
+  /* Keeping it here ensures it's always loaded with the layout */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #09090b;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #27272a;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3f3f46;
+  }
+</style>

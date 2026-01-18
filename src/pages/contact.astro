@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+---
+
+<Layout title="Contact Madan">
+  <Navbar />
+  <main class="pt-32 px-4 flex flex-col items-center justify-center min-h-[70vh]">
+    <div class="max-w-2xl w-full bg-surface border border-white/10 p-12 rounded-3xl text-center">
+      <h1 class="text-4xl font-bold mb-4 text-white">Let's Work Together</h1>
+      <p class="text-secondary text-lg mb-8">Currently seeking a Python Developer role to apply my programming skills to real-world projects[cite: 3].</p>
+      
+      <div class="space-y-4 text-left inline-block">
+        <div class="flex items-center gap-4">
+            <span class="text-accent">📍</span>
+            <span class="text-primary">Kavali, India [cite: 4]</span>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="text-accent">📧</span>
+            <span class="text-primary">madhanmohan08102002@gmail.com [cite: 7]</span>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="text-accent">📞</span>
+            <span class="text-primary">+91 8465826241 [cite: 6]</span>
+        </div>
+      </div>
+
+      <div class="mt-10">
+        <a href="/" class="text-accent hover:underline">← Back to Home</a>
+      </div>
+    </div>
+  </main>
+</Layout>

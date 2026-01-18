@@ -1,0 +1,52 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.jsx';
+import ProjectCard from '../components/ProjectCard.astro';
+import BentoGrid from '../components/BentoGrid.astro';
+---
+
+<Layout title="Madan Mohan Reddy | Python & MERN Developer">
+  <main class="relative">
+    <Navbar />
+    
+    <section id="home">
+      <Hero client:load />
+    </section>
+    
+    <section id="work" class="py-24 px-4 border-t border-white/5 bg-surface/30">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12">Selected Projects</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                {/* ValueVue Project from Resume */}
+                <ProjectCard 
+                  title="ValueVue: Retail Revolution"
+                  description="Created a MERN application connecting customers with local sellers for price comparisons using Google Maps APIs[cite: 21, 24, 25]."
+                  tags={["React.js", "MongoDB", "Node.js", "JWT"]}
+                  link="#"
+                  image="https://images.unsplash.com/photo-1472851294608-062f824d29cc?q=80&w=1000"
+                />
+
+                {/* Python Internship Details */}
+                <ProjectCard 
+                  title="Python Developer Intern"
+                  description="Developed and debugged Python programs at Youngminds Technology Solutions, improving functionality and reducing errors[cite: 12, 14]."
+                  tags={["Python", "Algorithms", "Debugging"]}
+                  link="#"
+                  image="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1000"
+                />
+
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+      <BentoGrid />
+    </section>
+    
+    <footer class="py-10 text-center text-zinc-600 text-sm">
+        &copy; 2026 Madan Mohan Reddy Velamuri.
+    </footer>
+  </main>
+</Layout>
